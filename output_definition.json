@@ -1,0 +1,10 @@
+{
+  "outputs": [
+    {
+      "name": "mentalist_output",
+      "type": "directory",
+      "path": "${params.output_folder}/${params.project_name}",
+      "description": "Workflow output directory"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "description": "Mentlist Enterobase workflow",
+  "type": "object",
+  "properties": {
+    "input_folder": {
+      "type": "string",
+      "format": "directory-path",
+      "description": "Input folder containing FASTQ files"
+    },
+    "output_folder": {
+      "type": "string",
+      "format": "directory-path",
+      "description": "Output folder"
+    },
+    "project_name": {
+      "type": "string",
+      "description": "Project name"
+    }
+  },
+  "required": [
+    "input_folder",
+    "project_name"
+  ]
+}
